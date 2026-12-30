@@ -57,3 +57,15 @@ node tools/export.mjs
 ```
 
 网页资料在 `docs/records.js`，展示分类和去重规则在 `docs/catalog.js`。三份专题 CSV 保留各自的来源字段。历史数据及媒体归各自权利人所有，具体出处和使用说明见 [SOURCES.md](SOURCES.md)。
+
+## 网站访问统计
+
+仅 [GitHub Pages 正式站点](https://loong0306.github.io/hgh-ufo-archive/) 加载 GoatCounter。直接打开本地 HTML 或运行本地预览不会加载该服务。统计不影响离线阅读。
+
+| 后台路径或事件 | 统计口径 |
+| --- | --- |
+| `/hgh-ufo-archive/` | GoatCounter 常规访问记录，按后台会话设置去重，不能精确识别自然人 |
+| `hgh-pageview` | 每次加载并显示网页计一次，包含刷新，站内章节跳转不重复统计 |
+| `hgh-video-play` | 视频实际开始播放时计一次。暂停、缓冲后继续不重复计算。播完重播或关闭后重新打开播放另计 |
+
+三个指标分别查看，不能相加。页面与播放事件使用固定名称，不附加资料库搜索词。浏览器拦截统计脚本时可能漏计。详见 [GoatCounter 的会话说明](https://www.goatcounter.com/help/sessions)和[事件说明](https://www.goatcounter.com/help/events)。
