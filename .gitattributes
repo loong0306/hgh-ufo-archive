@@ -1,0 +1,9 @@
+* text=auto
+*.csv -text whitespace=cr-at-eol
+*.txt -text
+*.mp4 binary
+*.png binary
+*.jpg binary
+# Keep padding in JPL Horizons source files.
+docs/assets/sun.txt -whitespace
+docs/assets/venus.txt -whitespace
